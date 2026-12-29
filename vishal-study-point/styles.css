@@ -558,3 +558,13 @@ html body,#app,#app *{font-family:var(--f-body)!important}
 html body #app#app .contact-item.contact-item>span{background:transparent!important;box-shadow:none!important;color:#111!important}
 html body #app#app .contact-item.contact-item>span svg{color:#111!important}
 html body #app#app .site-footer .contact-item.contact-item>span,html body #app#app .site-footer .contact-item.contact-item>span svg{color:#fff!important}
+
+/* v33: header never wraps text */
+#app .site-header :is(.desktop-nav a,.nav-cta,.brand .bname b,.brand .bname small){white-space:nowrap!important}
+#app .site-header .brand{flex:0 0 auto}
+@media (min-width:701px) and (max-width:1120px){
+ #app .site-header .navwrap{display:flex!important;flex-wrap:wrap!important;justify-content:space-between;align-items:center;height:auto!important;min-height:0!important;padding-top:10px;padding-bottom:4px;row-gap:4px}
+ #app .site-header .desktop-nav{order:3;flex:0 0 100%!important;width:100%;display:flex!important;justify-content:center;gap:clamp(14px,2.4vw,30px)!important;margin:0!important;padding:0!important}
+ #app .site-header .desktop-nav a{padding:10px 0!important}
+ #app .site-header .nav-cta{order:2;margin-left:auto}
+}
